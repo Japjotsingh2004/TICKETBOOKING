@@ -1,0 +1,17 @@
+{
+  "name": "ticketbooking",
+  "version": "1.0.0",
+  "description": "BAsic started boilerplate project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx nodemon src/index.js"
+  },
+  "author": "Japjot Singh",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "http-status-codes": "^2.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
